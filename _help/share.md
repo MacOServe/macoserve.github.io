@@ -4,6 +4,7 @@ permalink: /help/share/
 title: "Share a folder"
 symbol: folder.badge.person.crop
 order: 9
+image: file-sharing.png
 ---
 
 File Sharing makes folders available to Macs and Windows PCs on your network.

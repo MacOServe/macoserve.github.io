@@ -15,6 +15,8 @@ Needs an Apple silicon Mac with macOS 15 or later (containers need macOS 26).
 
 </section>
 
+<img class="shot" src="{{ '/assets/screenshots/overview.png' | relative_url }}" alt="MacServ's Overview: services, alerts and this Mac at a glance">
+
 ## What it does
 
 - **Websites:** Apache with virtual hosts, aliases, redirects, password-protected folders, WebDAV and caching. Each website's PHP can run as its own account.
@@ -27,6 +29,19 @@ Needs an Apple silicon Mac with macOS 15 or later (containers need macOS 26).
 - **File sharing:** SMB shares and Time Machine destinations with macOS's own server, and sharing-only accounts and groups.
 - **This Mac:** backups on a schedule, scheduled tasks, power and sleep, built-in services, and system information.
 - **Monitoring:** live status, graphs and alerts, and safe updates with rollback.
+
+## A look around
+
+<div class="gallery">
+  <figure><img src="{{ '/assets/screenshots/apps.png' | relative_url }}" alt="Apps"><figcaption>Apps: install web apps with one form each.</figcaption></figure>
+  <figure><img src="{{ '/assets/screenshots/install.png' | relative_url }}" alt="Installing Docmost"><figcaption>Installing an app: an address, and MacServ does the rest.</figcaption></figure>
+  <figure><img src="{{ '/assets/screenshots/web.png' | relative_url }}" alt="Web"><figcaption>Web: Apache, its websites, live figures and logs.</figcaption></figure>
+  <figure><img src="{{ '/assets/screenshots/containers.png' | relative_url }}" alt="Containers"><figcaption>Containers, with Apple's own container tool.</figcaption></figure>
+  <figure><img src="{{ '/assets/screenshots/file-sharing.png' | relative_url }}" alt="File Sharing"><figcaption>File Sharing: SMB shares and Time Machine destinations.</figcaption></figure>
+  <figure><img src="{{ '/assets/screenshots/users.png' | relative_url }}" alt="Users and Groups"><figcaption>Users &amp; Groups: sharing-only accounts and groups.</figcaption></figure>
+  <figure><img src="{{ '/assets/screenshots/backups.png' | relative_url }}" alt="Backups"><figcaption>Backups of folders on a schedule, beside Time Machine.</figcaption></figure>
+  <figure><img src="{{ '/assets/screenshots/built-in.png' | relative_url }}" alt="Built-in Services"><figcaption>macOS's own services: content caching, Time Machine, Remote Login and more.</figcaption></figure>
+</div>
 
 ## How it works
 

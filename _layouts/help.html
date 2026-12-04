@@ -12,6 +12,7 @@ layout: default
   </aside>
   <article>
     <h1>{{ page.title }}</h1>
+    {% if page.image %}<img class="shot" src="{{ '/assets/screenshots/' | append: page.image | relative_url }}" alt="{{ page.title }} in MacServ">{% endif %}
     {{ content }}
     <p class="note">This help is also in the app: <strong>Help › MacServ Help</strong>.</p>
   </article>

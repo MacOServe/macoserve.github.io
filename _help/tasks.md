@@ -4,6 +4,7 @@ permalink: /help/tasks/
 title: "Run something on a schedule"
 symbol: calendar.badge.clock
 order: 14
+image: tasks.png
 ---
 
 Scheduled Tasks run commands regularly, even when nobody is logged in.

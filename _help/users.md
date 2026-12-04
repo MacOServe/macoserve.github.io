@@ -4,6 +4,7 @@ permalink: /help/users/
 title: "Add people"
 symbol: person.2
 order: 10
+image: users.png
 ---
 
 Sharing-only accounts can use File Sharing but can't log in to this Mac.

@@ -1,0 +1,28 @@
+:root { color-scheme: light dark; --text: #1d1d1f; --muted: #6e6e73; --bg: #fff; --panel: #f5f5f7; --accent: #0066cc; --line: #d2d2d7; }
+@media (prefers-color-scheme: dark) { :root { --text: #f5f5f7; --muted: #a1a1a6; --bg: #161617; --panel: #232325; --accent: #4da3ff; --line: #3a3a3c; } }
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; color: var(--text); background: var(--bg); }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .9rem 1.5rem; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+.brand { font-weight: 600; font-size: 1.15rem; color: var(--text); }
+.top nav a { margin-left: 1.2rem; color: var(--text); }
+main { max-width: 980px; margin: 0 auto; padding: 2rem 1.5rem 3rem; }
+footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 2rem 1rem; border-top: 1px solid var(--line); }
+h1 { font-size: 2.4rem; line-height: 1.15; margin: .2rem 0 1rem; }
+h2 { margin-top: 2.2rem; }
+.hero { padding: 1.5rem 0 1rem; }
+.hero p { font-size: 1.15rem; max-width: 46rem; }
+.button { display: inline-block; padding: .55rem 1.1rem; border-radius: 980px; background: var(--accent); color: #fff; margin-right: .6rem; }
+.button:hover { text-decoration: none; opacity: .9; }
+.button.secondary { background: var(--panel); color: var(--accent); }
+.topics { columns: 2; padding-left: 1.2rem; }
+.help { display: grid; grid-template-columns: 240px 1fr; gap: 2.5rem; }
+.help aside ul { list-style: none; padding: 0; margin: .8rem 0 0; font-size: .95rem; }
+.help aside li { margin: .35rem 0; }
+.help aside li.current a { font-weight: 600; color: var(--text); }
+.help article ol li { margin: .45rem 0; }
+.help article h2 { font-size: 1.15rem; }
+.help article h2 + ul { background: var(--panel); border-radius: 10px; padding: 1rem 1rem 1rem 2.2rem; }
+.note { color: var(--muted); font-size: .9rem; margin-top: 2rem; }
+@media (max-width: 720px) { .help { grid-template-columns: 1fr; } .topics { columns: 1; } h1 { font-size: 1.9rem; } }

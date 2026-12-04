@@ -1,0 +1,12 @@
+title: MacServ
+description: A Mac-native server admin app that brings back much of macOS Server, built on open-source servers from Homebrew.
+url: https://macoserve.github.io
+baseurl: /macserv-site
+repository: MacOServe/macserv
+markdown: kramdown
+collections:
+  help:
+    output: true
+    sort_by: order
+exclude:
+  - README.md

@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<div class="help">
+  <aside>
+    <a class="all" href="{{ '/help/' | relative_url }}">All topics</a>
+    <ul>
+      {% for topic in site.help %}
+      <li{% if topic.url == page.url %} class="current"{% endif %}><a href="{{ topic.url | relative_url }}">{{ topic.title }}</a></li>
+      {% endfor %}
+    </ul>
+  </aside>
+  <article>
+    <h1>{{ page.title }}</h1>
+    {{ content }}
+    <p class="note">This help is also in the app: <strong>Help › MacServ Help</strong>.</p>
+  </article>
+</div>

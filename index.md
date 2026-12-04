@@ -13,6 +13,14 @@ MacServ brings back much of macOS Server: websites, databases, file sharing, use
 
 Needs an Apple silicon Mac with macOS 15 or later (containers need macOS 26).
 
+Or install it with Homebrew:
+
+```sh
+brew tap macoserve/tap
+brew trust macoserve/tap
+brew install --cask macserv
+```
+
 **This is a beta, and it isn't notarised by Apple yet.** The first time you open it, macOS says it can't check MacServ: click **Done**, then open **System Settings › Privacy & Security**, scroll down to the message about MacServ and click **Open Anyway**. You only need to do this once.
 
 </section>

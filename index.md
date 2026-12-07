@@ -21,7 +21,7 @@ brew trust macoserve/tap
 brew install --cask macserv
 ```
 
-**This is a beta, and it isn't notarised by Apple yet.** The first time you open it, macOS says it can't check MacServ: click **Done**, then open **System Settings › Privacy & Security**, scroll down to the message about MacServ and click **Open Anyway**. You only need to do this once.
+**This is a beta.** MacServ is signed and notarised by Apple, so it opens like any other app. When it asks, allow its helper in **System Settings › General › Login Items & Extensions**.
 
 </section>
 

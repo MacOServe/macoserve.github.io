@@ -33,12 +33,42 @@ brew install --cask macserv
 - **HTTPS:** self-signed certificates, certificate requests, or Let's Encrypt with automatic renewal.
 - **PHP:** several versions side by side, a version for each website, and its settings and extensions.
 - **Databases:** MariaDB and PostgreSQL, with users, nightly backups and a database for each site, plus Valkey for apps' caches and queues.
-- **Apps:** install WordPress, MediaWiki, Nextcloud, Vaultwarden, Immich, Paperless-ngx, Docmost, Forgejo, Jellyfin and more, each with its own website. More come from [community app profiles](https://github.com/MacOServe/macserv-apps#apps) (BentoPDF, An Otter Wiki, Beszel, Euro-Office Docs, FreshRSS, Kanboard and Termix so far), or import a `docker-compose.yml`.
+- **Apps:** each with its own website. Built in: WordPress, MediaWiki, Nextcloud, Vaultwarden, Uptime Kuma, Paperless-ngx, Docmost, Immich, OpenProject, ONLYOFFICE Docs, Forgejo, SFTPGo, AdGuard Home and Jellyfin. From [community app profiles](https://github.com/MacOServe/macserv-apps#apps): BentoPDF, An Otter Wiki, Beszel, Euro-Office Docs, FreshRSS, Kanboard and Termix. Or import a `docker-compose.yml`. [Every app](#apps).
 - **Sign-in:** one login, with an optional one-time code or passkey, in front of your apps.
 - **Containers:** Linux containers with Apple's own container tool, behind websites on this Mac.
 - **File sharing:** SMB shares and Time Machine destinations with macOS's own server, and sharing-only accounts and groups.
 - **This Mac:** backups on a schedule, scheduled tasks, power and sleep, built-in services, and system information.
 - **Monitoring:** live status, graphs and alerts, and safe updates with rollback.
+
+## Apps
+
+Each app gets its own website on this Mac, with HTTPS when there's a certificate. MacServ sets up what it needs (a database, Valkey, folders), and gives every app the same controls: a status light, Start and Stop, Update and its log.
+
+| App | What it is | Comes from |
+|---|---|---|
+| WordPress | Websites and blogs | Built in, on this Mac's PHP and MariaDB |
+| MediaWiki | The wiki that runs Wikipedia | Built in, on this Mac's PHP and MariaDB |
+| Nextcloud | Files, calendars and contacts | Built in, container |
+| Vaultwarden | Passwords, with the Bitwarden apps | Built in, container |
+| Uptime Kuma | Checks your sites and services are up | Built in, container |
+| Paperless-ngx | Scanned documents, searchable | Built in, container |
+| Docmost | A wiki and documentation | Built in, container |
+| Immich | Photos and videos from your phones | Built in, container |
+| OpenProject | Project management | Built in, container |
+| ONLYOFFICE Docs | Office editing for Nextcloud | Built in, container |
+| Forgejo | Git hosting | Built in, Homebrew service |
+| SFTPGo | File transfer: SFTP, FTP and the web | Built in, Homebrew service |
+| AdGuard Home | Ad blocking for your whole network | Built in, on this Mac |
+| Jellyfin | Films, TV and music streaming | Built in, Mac app |
+| BentoPDF | PDF tools that run in the browser | Community profile |
+| An Otter Wiki | A simple Markdown wiki, with history in Git | Community profile |
+| Beszel | Light server monitoring with alerts | Community profile |
+| Euro-Office Docs | Office editing for Nextcloud (an ONLYOFFICE fork) | Community profile |
+| FreshRSS | A feed reader, with phone apps | Community profile |
+| Kanboard | Kanban boards for projects | Community profile |
+| Termix | SSH terminals and file transfer in the browser | Community profile |
+
+Community apps arrive with **Apps › Check for New Apps**. For anything else, **Import docker-compose.yml…** turns an app's compose file into a profile of your own.
 
 ## A look around
 

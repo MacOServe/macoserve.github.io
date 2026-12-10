@@ -33,7 +33,7 @@ brew install --cask macserv
 - **HTTPS:** self-signed certificates, certificate requests, or Let's Encrypt with automatic renewal.
 - **PHP:** several versions side by side, a version for each website, and its settings and extensions.
 - **Databases:** MariaDB and PostgreSQL, with users, nightly backups and a database for each site, plus Valkey for apps' caches and queues.
-- **Apps:** each with its own website. Built in: WordPress, MediaWiki, Nextcloud, Vaultwarden, Uptime Kuma, Paperless-ngx, Docmost, Immich, OpenProject, ONLYOFFICE Docs, Forgejo, SFTPGo, AdGuard Home and Jellyfin. From [community app profiles](https://github.com/MacOServe/macserv-apps#apps): Audiobookshelf, BentoPDF, An Otter Wiki, Beszel, Euro-Office Docs, FreshRSS, Kanboard and Termix. Or import a `docker-compose.yml`. [Every app](#apps).
+- **Apps:** each with its own website. Built in: WordPress, MediaWiki, Nextcloud, Vaultwarden, Uptime Kuma, Paperless-ngx, Docmost, Immich, OpenProject, ONLYOFFICE Docs, Forgejo, SFTPGo, AdGuard Home and Jellyfin. From [community app profiles](https://github.com/MacOServe/macserv-apps#apps): Audiobookshelf, BentoPDF, An Otter Wiki, Beszel, Calibre-Web, Euro-Office Docs, FreshRSS, Kanboard, qBittorrent and Termix. Or import a `docker-compose.yml`. [Every app](#apps).
 - **Sign-in:** one login, with an optional one-time code or passkey, in front of your apps.
 - **Containers:** Linux containers with Apple's own container tool, behind websites on this Mac.
 - **File sharing:** SMB shares and Time Machine destinations with macOS's own server, and sharing-only accounts and groups.
@@ -64,9 +64,11 @@ Each app gets its own website on this Mac, with HTTPS when there's a certificate
 | BentoPDF | PDF tools that run in the browser | Community profile |
 | An Otter Wiki | A simple Markdown wiki, with history in Git | Community profile |
 | Beszel | Light server monitoring with alerts | Community profile |
+| Calibre-Web | Your Calibre library in the browser and on e-readers | Community profile |
 | Euro-Office Docs | Office editing for Nextcloud (an ONLYOFFICE fork) | Community profile |
 | FreshRSS | A feed reader, with phone apps | Community profile |
 | Kanboard | Kanban boards for projects | Community profile |
+| qBittorrent | A BitTorrent client in the browser | Community profile |
 | Termix | SSH terminals and file transfer in the browser | Community profile |
 
 Community apps arrive with **Apps › Check for New Apps**. For anything else, **Import docker-compose.yml…** turns an app's compose file into a profile of your own.

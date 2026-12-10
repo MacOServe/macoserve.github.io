@@ -39,6 +39,7 @@ brew install --cask macserv
 - **File sharing:** SMB shares and Time Machine destinations with macOS's own server, and sharing-only accounts and groups.
 - **This Mac:** backups on a schedule, scheduled tasks, power and sleep, built-in services, and system information.
 - **Monitoring:** live status, graphs and alerts, and safe updates with rollback.
+- **Web dashboard:** tiles for your apps and websites, with the server's status, for any device on your network.
 
 ## Apps
 

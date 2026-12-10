@@ -33,7 +33,7 @@ brew install --cask macserv
 - **HTTPS:** self-signed certificates, certificate requests, or Let's Encrypt with automatic renewal.
 - **PHP:** several versions side by side, a version for each website, and its settings and extensions.
 - **Databases:** MariaDB and PostgreSQL, with users, nightly backups and a database for each site, plus Valkey for apps' caches and queues.
-- **Apps:** each with its own website. Built in: WordPress, MediaWiki, Nextcloud, Vaultwarden, Uptime Kuma, Paperless-ngx, Docmost, Immich, OpenProject, ONLYOFFICE Docs, Forgejo, SFTPGo, AdGuard Home and Jellyfin. From [community app profiles](https://github.com/MacOServe/macserv-apps#apps): Audiobookshelf, BentoPDF, An Otter Wiki, Beszel, Calibre-Web, Euro-Office Docs, FreshRSS, Kanboard, qBittorrent and Termix. Or import a `docker-compose.yml`. [Every app](#apps).
+- **Apps:** each with its own website. Built in: WordPress, MediaWiki, Nextcloud, Vaultwarden, Paperless-ngx, Docmost, Immich, Forgejo, SFTPGo, AdGuard Home and Jellyfin. From [community app profiles](https://github.com/MacOServe/macserv-apps#apps): Audiobookshelf, BentoPDF, An Otter Wiki, Beszel, Calibre-Web, Euro-Office Docs, FreshRSS, Kanboard, ONLYOFFICE Docs, OpenProject, qBittorrent, Termix and Uptime Kuma. Or import a `docker-compose.yml`. [Every app](#apps).
 - **Sign-in:** one login, with an optional one-time code or passkey, in front of your apps.
 - **Containers:** Linux containers with Apple's own container tool, behind websites on this Mac.
 - **File sharing:** SMB shares and Time Machine destinations with macOS's own server, and sharing-only accounts and groups.
@@ -50,12 +50,12 @@ Each app gets its own website on this Mac, with HTTPS when there's a certificate
 | MediaWiki | The wiki that runs Wikipedia | Built in, on this Mac's PHP and MariaDB |
 | Nextcloud | Files, calendars and contacts | Built in, container |
 | Vaultwarden | Passwords, with the Bitwarden apps | Built in, container |
-| Uptime Kuma | Checks your sites and services are up | Built in, container |
+| Uptime Kuma | Checks your sites and services are up | Community profile |
 | Paperless-ngx | Scanned documents, searchable | Built in, container |
 | Docmost | A wiki and documentation | Built in, container |
 | Immich | Photos and videos from your phones | Built in, container |
-| OpenProject | Project management | Built in, container |
-| ONLYOFFICE Docs | Office editing for Nextcloud | Built in, container |
+| OpenProject | Project management | Community profile |
+| ONLYOFFICE Docs | Office editing for Nextcloud | Community profile |
 | Forgejo | Git hosting | Built in, Homebrew service |
 | SFTPGo | File transfer: SFTP, FTP and the web | Built in, Homebrew service |
 | AdGuard Home | Ad blocking for your whole network | Built in, on this Mac |

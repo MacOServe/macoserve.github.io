@@ -33,7 +33,7 @@ brew install --cask macserv
 - **HTTPS:** self-signed certificates, certificate requests, or Let's Encrypt with automatic renewal.
 - **PHP:** several versions side by side, a version for each website, and its settings and extensions.
 - **Databases:** MariaDB and PostgreSQL, with users, nightly backups and a database for each site, plus Valkey for apps' caches and queues.
-- **Apps:** install WordPress, MediaWiki, Nextcloud, Vaultwarden, Immich, Paperless-ngx, Docmost, Forgejo, Jellyfin and more, each with its own website. More come from [community app profiles](https://github.com/MacOServe/macserv-apps), or import a `docker-compose.yml`.
+- **Apps:** install WordPress, MediaWiki, Nextcloud, Vaultwarden, Immich, Paperless-ngx, Docmost, Forgejo, Jellyfin and more, each with its own website. More come from [community app profiles](https://github.com/MacOServe/macserv-apps#apps) (BentoPDF, An Otter Wiki, Beszel, Euro-Office Docs, FreshRSS, Kanboard and Termix so far), or import a `docker-compose.yml`.
 - **Sign-in:** one login, with an optional one-time code or passkey, in front of your apps.
 - **Containers:** Linux containers with Apple's own container tool, behind websites on this Mac.
 - **File sharing:** SMB shares and Time Machine destinations with macOS's own server, and sharing-only accounts and groups.

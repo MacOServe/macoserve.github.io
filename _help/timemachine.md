@@ -3,6 +3,7 @@ layout: help
 permalink: /help/timemachine/
 title: "Back up Macs with Time Machine"
 symbol: clock.arrow.circlepath
+requires: SYSTEM_SERVICES
 order: 11
 image: built-in.png
 ---

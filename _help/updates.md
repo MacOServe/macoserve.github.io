@@ -3,6 +3,7 @@ layout: help
 permalink: /help/updates/
 title: "Keep software up to date"
 symbol: arrow.down.circle
+requires: SYSTEM_SERVICES
 order: 17
 ---
 

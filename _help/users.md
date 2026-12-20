@@ -3,6 +3,7 @@ layout: help
 permalink: /help/users/
 title: "Add people"
 symbol: person.2
+requires: SYSTEM_SERVICES
 order: 10
 image: users.png
 ---

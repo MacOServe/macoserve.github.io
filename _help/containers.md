@@ -3,6 +3,7 @@ layout: help
 permalink: /help/containers/
 title: "Run an app in a container"
 symbol: shippingbox
+requires: SYSTEM_SERVICES
 order: 13
 image: containers.png
 ---

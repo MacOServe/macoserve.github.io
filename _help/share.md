@@ -3,6 +3,7 @@ layout: help
 permalink: /help/share/
 title: "Share a folder"
 symbol: folder.badge.person.crop
+requires: SYSTEM_SERVICES
 order: 9
 image: file-sharing.png
 ---
